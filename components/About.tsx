@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { withBasePath } from "@/lib/site";
 import { Boxes, ClipboardCheck, Factory, Ruler, ArrowUpRight } from "lucide-react";
 import SectionHeading from "@/components/SectionHeading";
 import { useSmoothScroll } from "@/components/providers/SmoothScroll";
@@ -49,7 +50,7 @@ export default function About() {
           <Reveal className="about-visual" y={36}>
             <div className="about-image-main">
               <Image
-                src="/images/architecture-04.jpg"
+                src={withBasePath("/images/architecture-04.jpg")}
                 alt="Architectural drafting and technical drawing work"
                 fill
                 sizes="(max-width: 900px) 100vw, 42vw"
@@ -70,7 +71,7 @@ export default function About() {
             </div>
             <div className="about-image-secondary">
               <Image
-                src="/images/interior-02.jpg"
+                src={withBasePath("/images/interior-02.jpg")}
                 alt="Contemporary interior with structural black framing"
                 fill
                 sizes="30vw"

@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { withBasePath } from "@/lib/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -15,8 +16,8 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Ibrahem Muhammed" }],
   icons: {
-    icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
-    shortcut: "/favicon.svg",
+    icon: [{ url: withBasePath("/favicon.svg"), type: "image/svg+xml" }],
+    shortcut: withBasePath("/favicon.svg"),
   },
   openGraph: {
     title: "Ibrahem Muhammed — From Concept to Reality",

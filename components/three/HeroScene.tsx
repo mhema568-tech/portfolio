@@ -20,6 +20,7 @@ import {
   useState,
   type ReactNode,
 } from "react";
+import { withBasePath } from "@/lib/site";
 import * as THREE from "three";
 
 const ORANGE = "#FF6A00";
@@ -343,7 +344,7 @@ function ScreenSurface({
   rotation?: [number, number, number];
   scale?: [number, number];
 }) {
-  const texture = useTexture("/images/architecture-03.jpg");
+  const texture = useTexture(withBasePath("/images/architecture-03.jpg"));
 
   useEffect(() => {
     texture.colorSpace = THREE.SRGBColorSpace;
@@ -934,7 +935,7 @@ function HeroScenePoster() {
   return (
     <div className="hero-scene-poster" aria-hidden="true">
       <Image
-        src="/images/hero-fallback.jpg"
+        src={withBasePath("/images/hero-fallback.jpg")}
         alt=""
         fill
         sizes="100vw"
