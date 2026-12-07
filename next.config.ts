@@ -2,9 +2,11 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  output: "export",
+  basePath: "/portfolio",
+  assetPrefix: "/portfolio/",
   images: {
-    formats: ["image/avif", "image/webp"],
-    qualities: [75, 90],
+    unoptimized: true,
   },
 };
 
